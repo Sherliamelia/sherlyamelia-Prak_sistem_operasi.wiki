@@ -11,6 +11,9 @@ Langkah-langkah pada remote server :
 
 ![image](https://github.com/user-attachments/assets/6d77ecce-a6dc-4c1d-a7ff-4aa36579f08a)
 
+![image](https://github.com/user-attachments/assets/0c303025-7893-4f96-9004-9a1b1c4c3246)
+
+
 
 
 
