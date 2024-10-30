@@ -16,22 +16,22 @@ Ketika menggunakan **Linux Server sebagai Remote Server**, protokol SSH biasanya
 
 # Langkah-langkah pada remote server dengan ssh :
 
-1.#  menginstal Openssh pada terminal ubuntu server
+# 1.#  menginstal Openssh pada terminal ubuntu server
 ![image](https://github.com/user-attachments/assets/1bad028d-7b04-489d-8452-3e7385886066)
 
-2. # kemudian ketik start dan cek status service pada openssh
+# 2.# kemudian ketik start dan cek status service pada openssh
 ![image](https://github.com/user-attachments/assets/7e70ea90-c95b-429d-8e1e-6a9c4e406d6d)
 
-3.# mengganti port ssh menjadi 40 ( nano /etc/ssh/sshd_config)
+# 3.# mengganti port ssh menjadi 40 ( nano /etc/ssh/sshd_config)
 ![image](https://github.com/user-attachments/assets/18dbc6b8-44f7-4567-a341-1c480ee70df1)
 
-4.# mengecek alamat ip 
+# 4.# mengecek alamat ip 
 ![image](https://github.com/user-attachments/assets/6d77ecce-a6dc-4c1d-a7ff-4aa36579f08a)
 
-5. # membuka aplikasi putty dan memasukkan ip dan port 40
+# 5. # membuka aplikasi putty dan memasukkan ip dan port 40
 ![image](https://github.com/user-attachments/assets/0c303025-7893-4f96-9004-9a1b1c4c3246)
 
-6.# jika sudah koneksi maka akan tampil login pada putty
+# 6.# jika sudah koneksi maka akan tampil login pada putty
 ![image](https://github.com/user-attachments/assets/3e048dc5-93a4-43ce-833e-275ec7d011f5)
 
 
