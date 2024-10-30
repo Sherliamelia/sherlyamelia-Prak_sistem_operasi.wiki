@@ -28,10 +28,10 @@ Ketika menggunakan **Linux Server sebagai Remote Server**, protokol SSH biasanya
 4.mengecek alamat ip 
 ![image](https://github.com/user-attachments/assets/6d77ecce-a6dc-4c1d-a7ff-4aa36579f08a)
 
-5. 
+5. membuka aplikasi putty dan memasukkan ip dan port 40
 ![image](https://github.com/user-attachments/assets/0c303025-7893-4f96-9004-9a1b1c4c3246)
 
-6
+6.ika sudah koneksi maka akan tampil login pada putty
 ![image](https://github.com/user-attachments/assets/3e048dc5-93a4-43ce-833e-275ec7d011f5)
 
 
