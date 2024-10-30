@@ -25,10 +25,10 @@ Ketika menggunakan **Linux Server sebagai Remote Server**, protokol SSH biasanya
 3.mengganti port ssh menjadi 40 ( nano /etc/ssh/sshd_config)
 ![image](https://github.com/user-attachments/assets/18dbc6b8-44f7-4567-a341-1c480ee70df1)
 
-4.mengecek Openssh sudah aktif 
+4.mengecek alamat ip 
 ![image](https://github.com/user-attachments/assets/6d77ecce-a6dc-4c1d-a7ff-4aa36579f08a)
 
-5. mengecek alamat ip add
+5. 
 ![image](https://github.com/user-attachments/assets/0c303025-7893-4f96-9004-9a1b1c4c3246)
 
 6
